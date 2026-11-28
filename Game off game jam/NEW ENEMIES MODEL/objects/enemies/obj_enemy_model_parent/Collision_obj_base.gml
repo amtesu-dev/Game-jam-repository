@@ -1,0 +1,1 @@
+reach_goal(other);

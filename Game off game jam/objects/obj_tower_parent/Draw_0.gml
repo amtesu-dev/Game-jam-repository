@@ -20,3 +20,10 @@ if (instance_exists(_target_nearest)) draw_text(_target_nearest.x,_target_neares
 
 draw_set_colour(c_white);
 draw_set_alpha(1);
+
+/////////////// TESTING AGAIN ///////////////////
+draw_set_colour(c_white);
+draw_set_halign(fa_center);
+draw_text(x, y - 32, "HP: " + string(hp));
+draw_set_halign(fa_left);
+////////////////////////////////////////////////

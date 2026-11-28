@@ -1,0 +1,141 @@
+spawn_timer = 0;
+last_route_offset = -1;
+spawned_total = 0;
+
+get_route_points = function(_route_id) {
+    var _points = [];
+    var _node_count = instance_number(obj_flexiblepath);
+
+    for (var _i = 0; _i < _node_count; _i++) {
+        var _node = instance_find(obj_flexiblepath, _i);
+        if (!instance_exists(_node) || _node.route_id != _route_id) continue;
+
+        var _insert_index = array_length(_points);
+        array_push(_points, {
+            x: _node.x,
+            y: _node.y,
+            order: _node.point_order
+        });
+
+        while (_insert_index > 0 && _points[_insert_index - 1].order > _points[_insert_index].order) {
+            var _swap = _points[_insert_index - 1];
+            _points[_insert_index - 1] = _points[_insert_index];
+            _points[_insert_index] = _swap;
+            _insert_index -= 1;
+        }
+    }
+
+    return _points;
+};
+
+distance_to_segment = function(_px, _py, _ax, _ay, _bx, _by) {
+    var _dx = _bx - _ax;
+    var _dy = _by - _ay;
+    var _length_squared = (_dx * _dx) + (_dy * _dy);
+
+    if (_length_squared <= 0) {
+        return point_distance(_px, _py, _ax, _ay);
+    }
+
+    var _projection = (((_px - _ax) * _dx) + ((_py - _ay) * _dy)) / _length_squared;
+    _projection = clamp(_projection, 0, 1);
+
+    var _closest_x = _ax + (_projection * _dx);
+    var _closest_y = _ay + (_projection * _dy);
+    return point_distance(_px, _py, _closest_x, _closest_y);
+};
+
+get_route_tower_pressure = function(_points) {
+    if (!avoid_tower_coverage) return 0;
+
+    var _score = 0;
+    var _tower_count = instance_number(obj_tower_parent);
+    var _point_count = array_length(_points);
+
+    for (var _tower_index = 0; _tower_index < _tower_count; _tower_index++) {
+        var _tower = instance_find(obj_tower_parent, _tower_index);
+        if (!instance_exists(_tower)) continue;
+
+        var _range = 120;
+        if (variable_instance_exists(_tower, "radius")) {
+            _range = max(1, _tower.radius);
+        }
+
+        var _nearest_distance = 1000000000;
+        for (var _segment_index = 0; _segment_index < _point_count - 1; _segment_index++) {
+            var _start = _points[_segment_index];
+            var _finish = _points[_segment_index + 1];
+            var _distance = distance_to_segment(
+                _tower.x, _tower.y,
+                _start.x, _start.y,
+                _finish.x, _finish.y
+            );
+            _nearest_distance = min(_nearest_distance, _distance);
+        }
+
+        if (_nearest_distance <= _range) {
+            var _damage_per_shot = 1;
+            if (variable_instance_exists(_tower, "bullet_dmg")) {
+                _damage_per_shot = max(0, _tower.bullet_dmg);
+            }
+
+            var _frames_per_shot = room_speed;
+            if (variable_instance_exists(_tower, "shoot_frames")) {
+                _frames_per_shot = max(1, _tower.shoot_frames);
+            }
+
+            var _damage_per_second = _damage_per_shot * room_speed / _frames_per_shot;
+            var _coverage = 1 - (_nearest_distance / _range);
+            _score += max(0.1, _damage_per_second) * _coverage;
+        }
+    }
+
+    return _score;
+};
+
+get_route_traffic = function(_route_id) {
+    var _traffic = 0;
+    var _enemy_count = instance_number(obj_enemy_model_parent);
+
+    for (var _i = 0; _i < _enemy_count; _i++) {
+        var _enemy = instance_find(obj_enemy_model_parent, _i);
+        if (!instance_exists(_enemy)) continue;
+        if (variable_instance_exists(_enemy, "route_id") && _enemy.route_id == _route_id) {
+            _traffic += 1;
+        }
+    }
+
+    return _traffic;
+};
+
+choose_route = function() {
+    var _route_total = max(1, floor(route_count));
+    var _start_offset = (last_route_offset + 1) mod _route_total;
+    var _best_offset = -1;
+    var _best_route_id = -1;
+    var _best_score = 1000000000;
+
+    for (var _scan = 0; _scan < _route_total; _scan++) {
+        var _offset = (_start_offset + _scan) mod _route_total;
+        var _route_id = first_route_id + _offset;
+        var _points = get_route_points(_route_id);
+        if (array_length(_points) < 2) continue;
+
+        var _tower_pressure = get_route_tower_pressure(_points);
+        var _traffic = get_route_traffic(_route_id);
+        var _score = (_tower_pressure * max(0, tower_pressure_weight))
+            + (_traffic * max(0, traffic_weight));
+
+        if (_score < _best_score) {
+            _best_score = _score;
+            _best_offset = _offset;
+            _best_route_id = _route_id;
+        }
+    }
+
+    if (_best_offset >= 0) {
+        last_route_offset = _best_offset;
+    }
+
+    return _best_route_id;
+};
