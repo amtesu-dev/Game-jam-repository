@@ -8,7 +8,7 @@ MenuTgXOff = 0
 MenuYOff = 0
 MenuTgYOff = 0
 
-GoMargin = 150;
+GoMargin = 100;
 
 SelLvl = 0
 SelLvlMax = 2
