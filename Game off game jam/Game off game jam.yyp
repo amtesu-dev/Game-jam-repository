@@ -83,7 +83,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Game off game jam",
   "resources":[
@@ -230,6 +230,7 @@
     {"id":{"name":"spr_fisherman","path":"sprites/spr_fisherman/spr_fisherman.yy",},},
     {"id":{"name":"spr_friend","path":"sprites/spr_friend/spr_friend.yy",},},
     {"id":{"name":"spr_grid_snap","path":"sprites/spr_grid_snap/spr_grid_snap.yy",},},
+    {"id":{"name":"spr_grid","path":"sprites/spr_grid/spr_grid.yy",},},
     {"id":{"name":"Spr_Harbour_floor","path":"sprites/Spr_Harbour_floor/Spr_Harbour_floor.yy",},},
     {"id":{"name":"spr_LevelThumbnail1","path":"sprites/spr_LevelThumbnail1/spr_LevelThumbnail1.yy",},},
     {"id":{"name":"spr_LevelThumbnail2","path":"sprites/spr_LevelThumbnail2/spr_LevelThumbnail2.yy",},},

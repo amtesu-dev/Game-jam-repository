@@ -14,22 +14,6 @@ if (position_meeting(mouse_x,mouse_y,_mouse_grid) and _mouse_grid.tower == noone
 		_mouse_obj = noone;
 	}
 	
-	
-	//if (_mouse_obj != noone and mouse_check_button_pressed(mb_left))
-	//{
-		
-	//	with (obj_grid_old)
-	//	{
-	//		instance_change(obj_grid_hover._mouse_obj,true);
-	//		MESSAGE
-	//	}
-	//	instance_create_layer(x,y,"lay_instances",_mouse_obj)
-	//	instance_destroy(_mouse_grid)
-		
-	//}
-	
-	
-	
 }
 
 
