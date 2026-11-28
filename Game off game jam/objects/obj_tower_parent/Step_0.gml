@@ -1,4 +1,9 @@
-
+///////// JUST FOR TESTING, REMOVE IT IF YOU WANT /////////
+if (hp <= 0) {
+	instance_destroy();
+	exit;
+}
+///////// JUST FOR TESTING, REMOVE IT IF YOU WANT /////////
 
 if (drag) can_shoot = false
 
