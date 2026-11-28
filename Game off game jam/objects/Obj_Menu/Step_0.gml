@@ -1,3 +1,20 @@
+if !instance_exists(Obj_menu_Btn_lvl_sel_nextLvl)
+{
+	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_lvl_sel_nextLvl)
+}
+if !instance_exists(Obj_menu_Btn_back)
+{
+	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_back)
+}
+if !instance_exists(Obj_menu_Btn_start)
+{
+	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_start)
+}
+if !instance_exists(Obj_menu_Btn_exit)
+{
+	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_exit)
+}
+
 if page = "title"
 {
 	if keyboard_check_pressed(vk_anykey)
@@ -28,15 +45,7 @@ if page = "main"
 {
 	MenuTgYOff = 0
 	#region btn
-	if !instance_exists(Obj_menu_Btn_start)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_start)
-	}
-
-	if !instance_exists(Obj_menu_Btn_exit)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_exit)
-	}
+	
 	#endregion
 	if canSwapMain
 	{
@@ -82,15 +91,6 @@ else
 if page = "LvSelect"
 {
 	MenuTgYOff = -1080
-	
-	if !instance_exists(Obj_menu_Btn_lvl_sel_nextLvl)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_lvl_sel_nextLvl)
-	}
-	if !instance_exists(Obj_menu_Btn_back)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_back)
-	}
 	
 	if SelLvl > SelLvlMax
 	{
