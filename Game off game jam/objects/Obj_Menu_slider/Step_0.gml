@@ -8,7 +8,7 @@ if drag = false
 		drag = true
 	}
 	
-	x = (variable_global_get(variable)/(maxVal - minVal)) * (maxValX - minValX)  + maxValX - 2* minValX
+	x = (variable_global_get(variable)/(maxVal - minVal)) * (maxValXOff - minValXOff) + minValX
 }
 else
 {

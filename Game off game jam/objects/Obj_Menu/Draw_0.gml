@@ -3,7 +3,7 @@
 	
 		switch SelLvl
 		{
-			default: draw_sprite(spr_LevelThumbnail1, 0, 0, MenuYOff + 1080);break;
+			default: draw_sprite(spr_LevelThumbnail_Harbour, 0, 0, MenuYOff + 1080);break;
 			case 1: draw_sprite(spr_LevelThumbnail2, 0, 0, MenuYOff + 1080);break;
 			case 2: draw_sprite(spr_LevelThumbnail3, 0, 0, MenuYOff + 1080);break;
 		}

@@ -1,0 +1,10 @@
+with instance_create_depth(0, 448, depth, Obj_Menu_slider)
+{
+	minVal = 0
+	maxVal = 1
+	variable = "mastervolume"
+	IsGlobal = true
+	
+	minValXOff = 2190
+	maxValXOff = 2782 
+}
