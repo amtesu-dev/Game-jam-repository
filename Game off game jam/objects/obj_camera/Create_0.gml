@@ -5,7 +5,6 @@
 //window_scale = mthd_calculate_max_window_scale();
 //mthd_init_window();
 
-order = 0;
 
 
 

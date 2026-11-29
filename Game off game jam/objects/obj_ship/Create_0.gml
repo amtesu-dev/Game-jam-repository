@@ -9,7 +9,6 @@
 
 //ap_ship = _ap_ship_1[0]
 
-array_push(global.array_ships,self)
 
 _grid_num = 2
 

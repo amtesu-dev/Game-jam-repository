@@ -15,3 +15,13 @@ if (room != rm_menu)
 	})
 
 }
+
+
+//if (room == rm_lvl_layout or rm_lvl_1 or rm_lvl_test)
+//{
+//	if ( global.array_ships[order] != undefined) 
+//	{
+//		obj_camera.camera_target = global.array_ships[order]
+//		//camera_target.can_move = true;
+//	}
+//}

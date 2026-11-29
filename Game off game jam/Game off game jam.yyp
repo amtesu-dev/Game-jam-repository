@@ -12,7 +12,6 @@
   "Folders":[
     {"$GMFolder":"","%Name":"ENEMIES BY AMTESU","folderPath":"folders/ENEMIES BY AMTESU.yy","name":"ENEMIES BY AMTESU","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"fonts","folderPath":"folders/fonts.yy","name":"fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"tile sets","folderPath":"folders/tile sets.yy","name":"tile sets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"notes","folderPath":"folders/notes.yy","name":"notes","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"bugs and issues","folderPath":"folders/notes/bugs and issues.yy","name":"bugs and issues","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"my tasks","folderPath":"folders/notes/my tasks.yy","name":"my tasks","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -69,6 +68,7 @@
     {"$GMFolder":"","%Name":"ui","folderPath":"folders/sprites/place holders/ui.yy","name":"ui","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"testing","folderPath":"folders/testing.yy","name":"testing","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Harbour","folderPath":"folders/testing/Harbour.yy","name":"Harbour","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"tile sets","folderPath":"folders/tile sets.yy","name":"tile sets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"UNUSED","folderPath":"folders/UNUSED.yy","name":"UNUSED","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"grids","folderPath":"folders/UNUSED/grids.yy","name":"grids","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
@@ -175,6 +175,7 @@
     {"id":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
     {"id":{"name":"rm_lvl_1","path":"rooms/rm_lvl_1/rm_lvl_1.yy",},},
     {"id":{"name":"rm_lvl_layout","path":"rooms/rm_lvl_layout/rm_lvl_layout.yy",},},
+    {"id":{"name":"rm_lvl_test","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},},
     {"id":{"name":"rm_menu_old","path":"rooms/rm_menu_old/rm_menu_old.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"id":{"name":"rm_path_test","path":"rooms/rm_path_test/rm_path_test.yy",},},
@@ -277,8 +278,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"roomId":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
+    {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"roomId":{"name":"rm_path_test","path":"rooms/rm_path_test/rm_path_test.yy",},},
     {"roomId":{"name":"rm_1","path":"rooms/rm_1/rm_1.yy",},},
     {"roomId":{"name":"Rm_HarbourBuild_test","path":"rooms/Rm_HarbourBuild_test/Rm_HarbourBuild_test.yy",},},
@@ -290,6 +291,7 @@
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_lvl_layout","path":"rooms/rm_lvl_layout/rm_lvl_layout.yy",},},
     {"roomId":{"name":"rm_lvl_1","path":"rooms/rm_lvl_1/rm_lvl_1.yy",},},
+    {"roomId":{"name":"rm_lvl_test","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

@@ -16,14 +16,19 @@ if keyboard_check(vk_control) && keyboard_check_pressed(ord("H"))
 
 
 //update the dragging process
-if (not update_drag)
-{
-	if (instance_exists(obj_drag_manager)) instance_destroy(obj_drag_manager);
-}
-else
-{
-	if (not instance_exists(obj_drag_manager)) instance_create_depth(0,0,depth,obj_drag_manager);
-}
+//if (not update_drag)
+//{
+//	if (instance_exists(obj_drag_manager)) instance_destroy(obj_drag_manager);
+//}
+//else
+//{
+//	if (not instance_exists(obj_drag_manager)) instance_create_depth(0,0,depth,obj_drag_manager);
+//}
+
+
+
+
+
 
 #region dev tools
 
@@ -54,4 +59,20 @@ if keyboard_check_pressed(ord("M"))
 
 #endregion
 
+
+// controling the camera targets
+if keyboard_check_pressed(vk_shift)
+{
+	//if (camera_target != noone) camera_target.can_move = false;
+
+	order ++;
+	if (order == array_length(global.array_ships)) order = 0;
+	
+	
+	if (global.array_ships[order] != undefined) 
+	{
+		obj_camera.camera_target = global.array_ships[order]
+		//camera_target.can_move = true;
+	}
+}
 ex_code_step();

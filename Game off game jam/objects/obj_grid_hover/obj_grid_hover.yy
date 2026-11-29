@@ -9,8 +9,8 @@
   "name":"obj_grid_hover",
   "overriddenProperties":[],
   "parent":{
-    "name":"grids",
-    "path":"folders/objects/game/grids.yy",
+    "name":"variables",
+    "path":"folders/objects/game/system/scripts/variables.yy",
   },
   "parentObjectId":null,
   "persistent":false,
