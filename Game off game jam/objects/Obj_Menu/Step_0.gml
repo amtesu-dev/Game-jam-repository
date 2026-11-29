@@ -4,6 +4,10 @@ if page != "title"
 	{
 		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_lvl_sel_nextLvl)
 	}
+	if !instance_exists(Obj_Menu_sett)
+	{
+		instance_create_depth(x, y, depth - 1, Obj_Menu_sett)
+	}
 	if !instance_exists(Obj_menu_Btn_back)
 	{
 		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_back)
