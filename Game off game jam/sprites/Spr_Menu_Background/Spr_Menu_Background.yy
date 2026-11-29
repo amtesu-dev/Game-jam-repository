@@ -19,6 +19,8 @@
   "height":1080,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"44fccd48-e6f6-4462-8fb0-e135a1f1672d","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"44fccd48-e6f6-4462-8fb0-e135a1f1672d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"de990aac-39b5-4f38-bfbb-9a2580aa6ae4","blendMode":0,"displayName":"Layer 2","isLocked":false,"name":"de990aac-39b5-4f38-bfbb-9a2580aa6ae4","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"643945fb-cbe0-441c-a2bd-fadf53e801ae","blendMode":0,"displayName":"default","isLocked":false,"name":"643945fb-cbe0-441c-a2bd-fadf53e801ae","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Spr_Menu_Background",

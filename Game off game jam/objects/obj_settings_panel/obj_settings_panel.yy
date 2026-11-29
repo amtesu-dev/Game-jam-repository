@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"menu",
-    "path":"folders/objects/game/ui/menu.yy",
+    "path":"folders/objects/menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,10 +27,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_settings_panel",
-    "path":"sprites/spr_settings_panel/spr_settings_panel.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

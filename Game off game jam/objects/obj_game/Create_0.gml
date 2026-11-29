@@ -3,6 +3,24 @@ randomise()
 //camPosId = 0
 //CamPosArr = [[0, 0], [1376, 0]]
 
+//[id, unlocked, sprite]
+global.TowerUnlocks = [
+["cannon", true, spr_cannon, 0],
+["minigun", false, spr_tower2, 100],
+["rocket launcher", false, spr_cannon, 100],
+["harpoon", false, spr_cannon, 70],
+]
+
+global.stars = 400
+
+//[room, sprite, name]
+global.Levels = [
+[noone, spr_LevelThumbnail_Harbour, "Harbour"],
+[noone, spr_LevelThumbnail_Shore, "Shore"],
+[noone, spr_LevelThumbnail_Harbour, "Open Seas"],
+[noone, spr_LevelThumbnail_Harbour, "Rocky Shore"],
+[noone, spr_LevelThumbnail_Harbour, "Dark Castle"],
+]
 
 x = 0
 y = 0

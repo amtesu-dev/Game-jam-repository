@@ -12,7 +12,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"menu",
-    "path":"folders/objects/game/ui/menu.yy",
+    "path":"folders/objects/menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
