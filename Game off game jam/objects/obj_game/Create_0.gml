@@ -13,6 +13,14 @@ global.TowerUnlocks = [
 
 global.stars = 400
 
+//[room, sprite, name]
+global.Levels = [
+[noone, spr_LevelThumbnail_Harbour, "Harbour"],
+[noone, spr_LevelThumbnail_Shore, "Shore"],
+[noone, spr_LevelThumbnail_Harbour, "Open Seas"],
+[noone, spr_LevelThumbnail_Harbour, "Rocky Shore"],
+[noone, spr_LevelThumbnail_Harbour, "Dark Castle"],
+]
 
 x = 0
 y = 0

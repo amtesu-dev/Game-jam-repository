@@ -1,14 +1,13 @@
 
 	draw_sprite(Spr_Menu_Background, 0, MenuXOff, MenuYOff)
 	
-		switch SelLvl
-		{
-			default: draw_sprite(spr_LevelThumbnail_Harbour, 0, 0, MenuYOff + 1080);break;
-			case 1: draw_sprite(spr_LevelThumbnail2, 0, 0, MenuYOff + 1080);break;
-			case 2: draw_sprite(spr_LevelThumbnail3, 0, 0, MenuYOff + 1080);break;
-		}
 	
-	with Obj_menu_Btn_back draw_self()
+	
+	for(var i = 0; i < array_length(global.Levels); i++)
+	{
+		draw_sprite(global.Levels[i][1], 0, LevelsXOff + 1920*i, MenuYOff + 1080)	
+	}
+	
 	with Obj_menu_Btn_start draw_self()
 	
 draw_sprite(TitleScreen, 0, 0, TitleYOff)

@@ -1,16 +1,8 @@
 if page != "title"
 {
-	if !instance_exists(Obj_menu_Btn_lvl_sel_nextLvl)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_lvl_sel_nextLvl)
-	}
 	if !instance_exists(Obj_Menu_sett)
 	{
 		instance_create_depth(x, y, depth - 1, Obj_Menu_sett)
-	}
-	if !instance_exists(Obj_menu_Btn_back)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_back)
 	}
 	if !instance_exists(Obj_menu_Btn_start)
 	{
@@ -99,9 +91,28 @@ if page = "LvSelect"
 {
 	MenuTgYOff = -1080
 	
-	if SelLvl > SelLvlMax
+	if canSwapMain
 	{
-		SelLvl = 0
+		if mouse_x > BASE_W - GoMargin && SelLvl + 1 < array_length(global.Levels)
+		{
+			SelLvl ++
+			canSwapMain = false
+		}
+		else if mouse_x < GoMargin && SelLvl > 0
+		{
+			SelLvl--
+			canSwapMain = false
+		}
+		else if mouse_y < GoMargin
+		{
+			page = "main"
+			canSwapMain = false
+		}
+	}
+	LevelsTgXOff = SelLvl * -1920
+	if mouse_x >= GoMargin && mouse_y >= GoMargin && mouse_x <= BASE_W - GoMargin
+	{
+		canSwapMain = true
 	}
 }
 
@@ -112,3 +123,5 @@ if page = "LvSelect"
 
 MenuXOff = lerp(MenuXOff, MenuTgXOff, 0.2)
 MenuYOff = lerp(MenuYOff, MenuTgYOff, 0.2)
+
+LevelsXOff = lerp(LevelsXOff, LevelsTgXOff, 0.2)

@@ -45,7 +45,7 @@
   "origin":3,
   "parent":{
     "name":"menu",
-    "path":"folders/sprites/place holders/menu.yy",
+    "path":"folders/sprites/finished sprites/menu.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
