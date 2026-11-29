@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v2",
+  "$GMNotes":"v1",
   "%Name":"naming scheme",
   "name":"naming scheme",
   "parent":{

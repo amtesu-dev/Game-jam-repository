@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v2",
+  "$GMNotes":"v1",
   "%Name":"scr_drag problem",
   "name":"scr_drag problem",
   "parent":{
