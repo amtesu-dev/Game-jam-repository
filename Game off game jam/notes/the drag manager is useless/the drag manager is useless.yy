@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v2",
+  "$GMNotes":"v1",
   "%Name":"the drag manager is useless",
   "name":"the drag manager is useless",
   "parent":{
