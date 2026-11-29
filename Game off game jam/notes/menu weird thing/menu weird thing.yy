@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"menu weird thing",
   "name":"menu weird thing",
   "parent":{

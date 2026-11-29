@@ -2,6 +2,55 @@ spawn_timer = 0;
 last_route_offset = -1;
 spawned_total = 0;
 
+// Wave settings can be changed in the Object Editor or overridden per room
+// instance. Set wave_plan to an array such as [5, 8, 12] for custom wave sizes.
+wave_plan = [];
+wave_number = 1;
+wave_spawned = 0;
+wave_target = 0;
+wave_state = 0; // 0 = initialize, 1 = spawning, 2 = clearing, 3 = break, 4 = complete
+wave_timer = 0;
+
+get_wave_size = function(_wave) {
+    var _index = max(0, floor(_wave) - 1);
+    var _plan_length = array_length(wave_plan);
+
+    if (_index < _plan_length) {
+        return max(0, floor(wave_plan[_index]));
+    }
+
+    var _growth_steps = max(0, floor(_wave) - 1);
+    var _base_size = max(0, floor(wave_start_count));
+    if (_plan_length > 0) {
+        _base_size = max(0, floor(wave_plan[_plan_length - 1]));
+        _growth_steps = max(0, floor(_wave) - _plan_length);
+    }
+    _base_size += _growth_steps * max(0, floor(wave_growth));
+    var _multiplier = max(0, wave_size_multiplier);
+    return max(0, floor(_base_size * power(_multiplier, _growth_steps)));
+};
+
+get_wave_spawn_interval = function(_wave) {
+    var _interval = spawn_frames - (max(0, floor(_wave) - 1) * max(0, wave_spawn_speedup));
+    return max(max(1, wave_min_spawn_frames), floor(_interval));
+};
+
+count_wave_enemies = function() {
+    var _active = 0;
+    var _count = instance_number(obj_enemy_model_parent);
+
+    for (var _i = 0; _i < _count; _i++) {
+        var _enemy = instance_find(obj_enemy_model_parent, _i);
+        if (!instance_exists(_enemy)) continue;
+        if (variable_instance_exists(_enemy, "wave_spawner_id")
+            && _enemy.wave_spawner_id == id) {
+            _active += 1;
+        }
+    }
+
+    return _active;
+};
+
 get_route_points = function(_route_id) {
     var _points = [];
     var _node_count = instance_number(obj_flexiblepath);

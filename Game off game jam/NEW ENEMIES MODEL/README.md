@@ -19,6 +19,12 @@ This folder contains an enemy and route model that can be tested in a room made 
 
 The path markers draw a line to the next point with the same route ID. Change the `spriteId` for `obj_flexiblepath` in the Object Editor if the route should use another marker sprite.
 
+## Flexible waves
+
+`obj_enemy_spawner` runs waves by default. Its Object Editor properties control the starting enemy count, added count per wave, optional multiplier, spawn pacing, break between waves, special-enemy interval, and optional wave limit. Set `wave_limit` to `0` for endless progression. Set `waves_enabled` to `false` to return to endless spawning without wave breaks.
+
+For a hand-authored sequence, set `wave_plan` in the room instance's Creation Code, for example `wave_plan = [4, 7, 11, 16];`. Listed sizes override the formula; waves after the list continue with the configured growth and multiplier. A zero in the list creates a pause-only wave. The spawner tracks enemies it created, so multiple spawners can run separate wave schedules.
+
 ## Enemy stats
 
 | Object | Speed | Health | Goal damage | Turret damage |
