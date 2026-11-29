@@ -11,7 +11,7 @@ for(var i = 0; i < array_length(global.TowerUnlocks); i++)
 	}
 }
 
-if mouse_check_button(mb_left) && selpos != -1
+if mouse_check_button_pressed(mb_left) && selpos != -1
 {
 	if global.stars >= global.TowerUnlocks[selpos][3]
 	{

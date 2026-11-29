@@ -6,5 +6,17 @@ with instance_create_depth(0, 448, depth, Obj_Menu_slider)
 	IsGlobal = true
 	
 	minValXOff = 2190
-	maxValXOff = 2782 
+	maxValXOff = 2382 
+	
+	name = "master volume"
+}
+with instance_create_depth(0, 448, depth, Obj_Menu_checkbox)
+{
+	variable = "fullscreen"
+	IsGlobal = true
+	
+	XOff = 2190
+	YOff = 500
+	
+	name = "Fullscreen"
 }

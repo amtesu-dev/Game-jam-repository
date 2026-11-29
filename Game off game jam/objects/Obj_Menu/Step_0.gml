@@ -66,6 +66,13 @@ if page = "main"
 				MenuTgXOff = 0
 				canSwapMain = false
 			}
+			if mouse_x > BASE_W - GoMargin && mouse_y > BASE_H - GoMargin
+			{
+				if !instance_exists(Obj_Menu_ye)
+				{
+					instance_create_depth(0, 0, depth - 999, Obj_Menu_ye)
+				}
+			}
 		}
 		else if MenuTgXOff = 1920
 		{

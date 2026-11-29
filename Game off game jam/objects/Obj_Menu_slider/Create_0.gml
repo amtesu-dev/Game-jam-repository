@@ -14,6 +14,8 @@ maxVal = 5
 
 IsGlobal = true
 
-global.mastervolume = 1
+
 
 variable = "mastervolume"
+
+name = ""

@@ -1,3 +1,8 @@
+if global.fullscreen
+{
+	window_set_fullscreen(true)
+}
+else window_set_fullscreen(false)
 
 if keyboard_check_pressed(vk_space) target_is_pos = !target_is_pos
 
