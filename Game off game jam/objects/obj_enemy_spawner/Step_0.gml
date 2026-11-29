@@ -75,13 +75,13 @@ if (_spawn_psychopath) {
     _enemy_object = obj_dude_enemy_psychopath;
 } else if (random_enemy_type) {
     _enemy_object = choose(
-        obj_dude_enemy_regular,
+        obj_enemy_battleship,
         obj_dude_enemy_fastandeweak,
         obj_dude_enemy_tank,
         obj_dude_enemy_dps
     );
 } else if (_enemy_object == obj_dude_enemy_psychopath) {
-    _enemy_object = obj_dude_enemy_regular;
+    _enemy_object = obj_enemy_battleship;
 }
 
 var _is_psychopath = (_enemy_object == obj_dude_enemy_psychopath);

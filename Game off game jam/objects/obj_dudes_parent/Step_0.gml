@@ -11,7 +11,7 @@ if (instance_exists(_tar))
 	if ((not _set_target) and 
 	rectangle_in_circle(_tar.bbox_left,_tar.bbox_top,_tar.bbox_right,_tar.bbox_bottom,x,y,radius) == 2)
 	{
-		target = _tar
+		target = _tar;
 	}
 	else target = noone;
 }

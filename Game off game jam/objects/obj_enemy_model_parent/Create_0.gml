@@ -1,5 +1,14 @@
 event_inherited();
 
+
+enum MOVE_DIR
+{
+	UP,
+	DOWN,
+	LEFT,
+	RIGHT
+}
+
 // Keep the existing tower and bullet code compatible with this enemy family.
 move_speed = max(0, move_speed);
 speed = 0;

@@ -13,7 +13,7 @@ function func_shop_ui_set()
 	//_x_ancor = VIEW_X;
 	
 	var _item_list = global.array_items,
-	_shop_slot_num = 4,
+	_shop_slot_num = array_length(global.array_items),
 	_var_struct = {
 	
 		y: _y_ancor,

@@ -18,8 +18,8 @@
     "path":"folders/ENEMIES BY AMTESU.yy",
   },
   "parentObjectId":{
-    "name":"obj_enemy_model_parent",
-    "path":"objects/obj_enemy_model_parent/obj_enemy_model_parent.yy",
+    "name":"obj_enemy_battleship",
+    "path":"objects/obj_enemy_battleship/obj_enemy_battleship.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -39,8 +39,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_enemy",
-    "path":"sprites/spr_enemy/spr_enemy.yy",
+    "name":"spr_battleship_left_armored",
+    "path":"sprites/spr_battleship_left_armored/spr_battleship_left_armored.yy",
   },
   "spriteMaskId":null,
   "visible":true,

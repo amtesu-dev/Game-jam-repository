@@ -42,6 +42,10 @@
     {"$GMObjectProperty":"v2","%Name":"tower_attack_frames","filters":[],"listItems":[],"multiselect":false,"name":"tower_attack_frames","rangeEnabled":true,"rangeMax":600.0,"rangeMin":1.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"45","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"goal_reach_distance","filters":[],"listItems":[],"multiselect":false,"name":"goal_reach_distance","rangeEnabled":true,"rangeMax":200.0,"rangeMin":1.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"24","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"reward_points","filters":[],"listItems":[],"multiselect":false,"name":"reward_points","rangeEnabled":true,"rangeMax":100.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"image_follow_dir","filters":[],"listItems":[],"multiselect":false,"name":"image_follow_dir","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"death_snd","filters":[
+        "GMSound",
+      ],"listItems":[],"multiselect":false,"name":"death_snd","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"snd_death_fish","path":"sounds/snd_death_fish/snd_death_fish.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"snd_death_fish","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

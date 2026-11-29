@@ -35,13 +35,14 @@ if (path_point_index < _point_count) {
         path_point_index += 1;
     } else {
         direction = point_direction(x, y, _point.x, _point.y);
-        image_angle = direction;
+		
+        if (image_follow_dir) image_angle = direction;
         x += lengthdir_x(move_speed, direction);
         y += lengthdir_y(move_speed, direction);
     }
 } else if (instance_exists(goal_target)) {
     direction = point_direction(x, y, goal_target.x, goal_target.y);
-    image_angle = direction;
+    if (image_follow_dir) image_angle = direction;
 
     var _travel_distance = min(move_speed, point_distance(x, y, goal_target.x, goal_target.y));
     x += lengthdir_x(_travel_distance, direction);
