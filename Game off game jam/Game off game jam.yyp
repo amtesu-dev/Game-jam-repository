@@ -87,7 +87,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Game off game jam",
   "resources":[
@@ -109,6 +109,7 @@
     {"id":{"name":"shop NEW bug","path":"notes/shop NEW bug/shop NEW bug.yy",},},
     {"id":{"name":"shop new NEW bug","path":"notes/shop new NEW bug/shop new NEW bug.yy",},},
     {"id":{"name":"the drag manager is useless","path":"notes/the drag manager is useless/the drag manager is useless.yy",},},
+    {"id":{"name":"wave system","path":"notes/wave system/wave system.yy",},},
     {"id":{"name":"we could probalby use less button objs","path":"notes/we could probalby use less button objs/we could probalby use less button objs.yy",},},
     {"id":{"name":"obj_base","path":"objects/obj_base/obj_base.yy",},},
     {"id":{"name":"obj_bullet_mortar_explosion","path":"objects/obj_bullet_mortar_explosion/obj_bullet_mortar_explosion.yy",},},
@@ -174,6 +175,7 @@
     {"id":{"name":"Rm_HarbourBuild_test","path":"rooms/Rm_HarbourBuild_test/Rm_HarbourBuild_test.yy",},},
     {"id":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
     {"id":{"name":"rm_lvl_1","path":"rooms/rm_lvl_1/rm_lvl_1.yy",},},
+    {"id":{"name":"rm_lvl_layout_1","path":"rooms/rm_lvl_layout_1/rm_lvl_layout_1.yy",},},
     {"id":{"name":"rm_lvl_layout","path":"rooms/rm_lvl_layout/rm_lvl_layout.yy",},},
     {"id":{"name":"rm_menu_old","path":"rooms/rm_menu_old/rm_menu_old.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
@@ -288,6 +290,7 @@
     {"roomId":{"name":"Menu","path":"rooms/Menu/Menu.yy",},},
     {"roomId":{"name":"rm_lvl_layout","path":"rooms/rm_lvl_layout/rm_lvl_layout.yy",},},
     {"roomId":{"name":"rm_lvl_1","path":"rooms/rm_lvl_1/rm_lvl_1.yy",},},
+    {"roomId":{"name":"rm_lvl_layout_1","path":"rooms/rm_lvl_layout_1/rm_lvl_layout_1.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

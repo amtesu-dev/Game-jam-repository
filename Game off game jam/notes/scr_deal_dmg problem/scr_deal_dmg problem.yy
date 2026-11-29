@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"scr_deal_dmg problem",
   "name":"scr_deal_dmg problem",
   "parent":{

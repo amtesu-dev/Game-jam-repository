@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"hey so snapping stuff (while dragging) kinda sucks",
   "name":"hey so snapping stuff (while dragging) kinda sucks",
   "parent":{
