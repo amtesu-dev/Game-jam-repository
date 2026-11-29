@@ -10,3 +10,13 @@ with instance_create_depth(0, 448, depth, Obj_Menu_slider)
 	
 	name = "master volume"
 }
+with instance_create_depth(0, 448, depth, Obj_Menu_checkbox)
+{
+	variable = "fullscreen"
+	IsGlobal = true
+	
+	XOff = 2190
+	YOff = 500
+	
+	name = "Fullscreen"
+}
