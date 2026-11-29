@@ -271,6 +271,7 @@
     {"id":{"name":"spr_UI_health","path":"sprites/spr_UI_health/spr_UI_health.yy",},},
     {"id":{"name":"spr_UI_panel","path":"sprites/spr_UI_panel/spr_UI_panel.yy",},},
     {"id":{"name":"spr_ui_sheet","path":"sprites/spr_ui_sheet/spr_ui_sheet.yy",},},
+    {"id":{"name":"spr_UI_star","path":"sprites/spr_UI_star/spr_UI_star.yy",},},
     {"id":{"name":"spr_x","path":"sprites/spr_x/spr_x.yy",},},
     {"id":{"name":"Sprite62","path":"sprites/Sprite62/Sprite62.yy",},},
     {"id":{"name":"TitleScreen","path":"sprites/TitleScreen/TitleScreen.yy",},},
