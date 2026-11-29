@@ -1,17 +1,17 @@
 {
   "$GMObject":"",
-  "%Name":"Obj_menu_Btn_exit",
+  "%Name":"Obj_Menu_Shop",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Obj_menu_Btn_exit",
+  "name":"Obj_Menu_Shop",
   "overriddenProperties":[],
   "parent":{
     "name":"menu",
-    "path":"folders/objects/game/ui/menu.yy",
+    "path":"folders/objects/game/menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_button_exit",
-    "path":"sprites/spr_button_exit/spr_button_exit.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

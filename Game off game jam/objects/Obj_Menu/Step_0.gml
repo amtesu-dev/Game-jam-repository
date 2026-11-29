@@ -10,9 +10,9 @@ if !instance_exists(Obj_menu_Btn_start)
 {
 	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_start)
 }
-if !instance_exists(Obj_menu_Btn_exit)
+if !instance_exists(Obj_Menu_Shop)
 {
-	instance_create_depth(x, y, depth - 1, Obj_menu_Btn_exit)
+	instance_create_depth(x, y, depth - 1, Obj_Menu_Shop)
 }
 
 if page = "title"

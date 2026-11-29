@@ -10,6 +10,5 @@
 	
 	with Obj_menu_Btn_back draw_self()
 	with Obj_menu_Btn_start draw_self()
-	with Obj_menu_Btn_exit draw_self()
 	
 draw_sprite(TitleScreen, 0, 0, TitleYOff)
