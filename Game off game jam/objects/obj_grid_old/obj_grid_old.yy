@@ -2,7 +2,6 @@
   "$GMObject":"",
   "%Name":"obj_grid_old",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":2,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
@@ -32,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_grid_snap",
-    "path":"sprites/spr_grid_snap/spr_grid_snap.yy",
+    "name":"spr_grid",
+    "path":"sprites/spr_grid/spr_grid.yy",
   },
   "spriteMaskId":null,
   "visible":true,

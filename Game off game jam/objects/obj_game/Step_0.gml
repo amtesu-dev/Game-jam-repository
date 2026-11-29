@@ -47,6 +47,11 @@ if keyboard_check_pressed(ord("P")) and room_previous(room) != -1
 	room_goto_previous()
 }
 
+if keyboard_check_pressed(ord("M"))
+{
+	room_goto(rm_menu)
+}
+
 #endregion
 
 ex_code_step();

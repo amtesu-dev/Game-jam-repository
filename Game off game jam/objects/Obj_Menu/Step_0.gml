@@ -51,7 +51,7 @@ if page = "main"
 	{
 		if MenuTgXOff = 0
 		{
-			if abs(camera_get_view_width(view_camera[0]) - mouse_x) < GoMargin
+			if mouse_x > BASE_W - GoMargin
 			{
 				MenuTgXOff = -1920
 			}
@@ -70,14 +70,14 @@ if page = "main"
 		}
 		else if MenuTgXOff = 1920
 		{
-			if abs(camera_get_view_width(view_camera[0]) - mouse_x) < GoMargin
+			if mouse_x > BASE_W - GoMargin
 			{
 				MenuTgXOff = 0
 				canSwapMain = false
 			}
 		}
 	}
-	if mouse_x >= GoMargin && abs(camera_get_view_width(view_camera[0]) - mouse_x) >= GoMargin
+	if mouse_x >= GoMargin && mouse_x <= BASE_W - GoMargin
 	{
 		canSwapMain = true
 	}
