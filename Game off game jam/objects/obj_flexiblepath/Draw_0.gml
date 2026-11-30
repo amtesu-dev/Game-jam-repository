@@ -30,4 +30,4 @@ if (draw_route) {
 }
 
 draw_self();
-draw_text(x + 8, y - 12, string(route_id) + ":" + string(point_order));
+draw_text(x + 8, y - 12, string(f_id) + ":" + string(route_id mod 100) + ":" + string(point_order));

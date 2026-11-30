@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"shop new NEW bug",
   "name":"shop new NEW bug",
   "parent":{

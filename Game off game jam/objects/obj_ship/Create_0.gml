@@ -1,5 +1,3 @@
-
-
 //var _ap_ship_1 = [];
 
 //_ap_ship_1[0] = [
@@ -128,3 +126,7 @@ spawn_timer = 0;
 
 tower = instance_create_depth(x,y,depth - 10,obj_tower_cannon);
 
+// Hull health. hp_max can be overridden per ship in the room instance.
+if (!variable_instance_exists(id, "hp_max")) hp_max = 100;
+hp_max = max(1, floor(hp_max));
+hp = hp_max;

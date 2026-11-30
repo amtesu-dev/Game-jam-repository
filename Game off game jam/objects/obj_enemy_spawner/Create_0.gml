@@ -1,6 +1,8 @@
 spawn_timer = 0;
 last_route_offset = -1;
 spawned_total = 0;
+f_id = max(0, floor(f_id));
+route_owner_id = 0;
 
 // Wave settings can be changed in the Object Editor or overridden per room
 // instance. Set wave_plan to an array such as [5, 8, 12] for custom wave sizes.
@@ -10,6 +12,9 @@ wave_spawned = 0;
 wave_target = 0;
 wave_state = 0; // 0 = initialize, 1 = spawning, 2 = clearing, 3 = break, 4 = complete
 wave_timer = 0;
+wave_local_token = -1;
+wave_slot = 0;
+wave_quota = 0;
 
 get_wave_size = function(_wave) {
     var _index = max(0, floor(_wave) - 1);
@@ -35,15 +40,15 @@ get_wave_spawn_interval = function(_wave) {
     return max(max(1, wave_min_spawn_frames), floor(_interval));
 };
 
-count_wave_enemies = function() {
+count_wave_enemies = function(_wave_token) {
     var _active = 0;
     var _count = instance_number(obj_enemy_model_parent);
 
     for (var _i = 0; _i < _count; _i++) {
         var _enemy = instance_find(obj_enemy_model_parent, _i);
         if (!instance_exists(_enemy)) continue;
-        if (variable_instance_exists(_enemy, "wave_spawner_id")
-            && _enemy.wave_spawner_id == id) {
+        if (variable_instance_exists(_enemy, "wave_global_token")
+            && _enemy.wave_global_token == _wave_token) {
             _active += 1;
         }
     }
@@ -59,17 +64,43 @@ get_route_points = function(_route_id) {
         var _node = instance_find(obj_flexiblepath, _i);
         if (!instance_exists(_node) || _node.route_id != _route_id) continue;
 
+        var _route_distance = 0;
+        if (variable_instance_exists(_node, "route_distance")) {
+            _route_distance = _node.route_distance;
+        }
+
         var _insert_index = array_length(_points);
         array_push(_points, {
             x: _node.x,
             y: _node.y,
-            order: _node.point_order
+            order: _node.point_order,
+            distance: _route_distance
         });
 
-        while (_insert_index > 0 && _points[_insert_index - 1].order > _points[_insert_index].order) {
-            var _swap = _points[_insert_index - 1];
-            _points[_insert_index - 1] = _points[_insert_index];
-            _points[_insert_index] = _swap;
+        // Equal orders are resolved by distance to the spawner, then by
+        // position, so the result never depends on instance creation order.
+        while (_insert_index > 0) {
+            var _previous = _points[_insert_index - 1];
+            var _current = _points[_insert_index];
+            var _swap = false;
+
+            if (_previous.order > _current.order) {
+                _swap = true;
+            } else if (_previous.order == _current.order) {
+                if (_previous.distance > _current.distance) {
+                    _swap = true;
+                } else if (_previous.distance == _current.distance) {
+                    if (_previous.y > _current.y
+                        || (_previous.y == _current.y && _previous.x > _current.x)) {
+                        _swap = true;
+                    }
+                }
+            }
+
+            if (!_swap) break;
+
+            _points[_insert_index - 1] = _current;
+            _points[_insert_index] = _previous;
             _insert_index -= 1;
         }
     }

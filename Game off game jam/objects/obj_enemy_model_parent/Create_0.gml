@@ -23,6 +23,13 @@ path_point_index = 0;
 goal_target = noone;
 tower_attack_timer = 0;
 tower_target = noone;
+attack_target = noone;
+attack_animation_active = false;
+attack_sprite = noone;
+attack_visual_scale = 1;
+attack_animation_fps = 15;
+attack_projectile_speed = 5;
+attack_projectile_offset = 24;
 
 find_goal_target = function() {
     if (instance_number(obj_ship) > 0) {
@@ -103,8 +110,5 @@ attack_nearest_tower = function() {
         }
     }
 
-    if (instance_exists(_nearest_tower)) {
-        apply_damage_to(_nearest_tower, tower_damage);
-        tower_attack_timer = max(1, tower_attack_frames);
-    }
+    return _nearest_tower;
 };

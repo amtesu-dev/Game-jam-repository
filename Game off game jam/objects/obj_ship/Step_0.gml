@@ -1,4 +1,9 @@
-
+// Keep hull health inside its valid range and destroy when depleted.
+hp = clamp(hp, 0, hp_max);
+if (hp <= 0) {
+    instance_destroy();
+    exit;
+}
 
 //tower.x = x
 //tower.y = y
@@ -79,16 +84,3 @@ array_foreach(arr_attached,function(_item)
 	//}
 	
 })
-
-
-
-
-
-
-
-
-
-
-
-
-

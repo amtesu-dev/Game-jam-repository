@@ -1,4 +1,16 @@
 
+global.wave_manager = {
+	room_id: room,
+	number: 0,
+	state: 0,
+	timer: 0,
+	target: 0,
+	spawned: 0,
+	token: 0,
+	spawner_count: 0,
+	leader_id: noone,
+	routes_configured: false
+};
 
 ex_code_room_start();
 

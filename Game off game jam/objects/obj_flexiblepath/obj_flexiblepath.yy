@@ -28,8 +28,9 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"route_id","filters":[],"listItems":[],"multiselect":false,"name":"route_id","rangeEnabled":true,"rangeMax":99.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"point_order","filters":[],"listItems":[],"multiselect":false,"name":"point_order","rangeEnabled":true,"rangeMax":99.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"f_id","filters":[],"listItems":[],"multiselect":false,"name":"f_id","rangeEnabled":true,"rangeMax":99.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varDescription":"Spawner ID that owns this point. Match it with the spawner's f_id; 0 automatically assigns the nearest spawner.","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"route_id","filters":[],"listItems":[],"multiselect":false,"name":"route_id","rangeEnabled":true,"rangeMax":99.0,"rangeMin":1.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varDescription":"Local route number for this spawner, from 1 to route_count.","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"point_order","filters":[],"listItems":[],"multiselect":false,"name":"point_order","rangeEnabled":true,"rangeMax":999.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varDescription":"Order along this route. 0 automatically orders the whole route from the spawner outward; set every point explicitly to control the order.","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"draw_route","filters":[],"listItems":[],"multiselect":false,"name":"draw_route","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
   ],
   "resourceType":"GMObject",

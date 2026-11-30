@@ -1,6 +1,12 @@
 // Inherit the parent event
 event_inherited();
 
+if (attack_animation_active) {
+	sprite_index = attack_sprite;
+	exit;
+}
+
+image_angle = 0;
 
 if (direction <= 45 or direction >= 315)
 {
