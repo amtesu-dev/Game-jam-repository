@@ -1,6 +1,33 @@
+if !global.IniSetUp
+{
+	ini_open(global.saveINI)
+	global.stars = ini_read_real("val", "stars", 400)
+	for(var i = 0; i < array_length(global.TowerUnlocks); i++)
+	{
+		global.TowerUnlocks[i][1] = ini_read_real("towers", global.TowerUnlocks[i][4], false)
+	}
+	ini_close()
+	global.IniSetUp = true
+}
+
+if keyboard_check(vk_control) && keyboard_check_pressed(ord("R"))
+{
+	global.stars = 0
+	for(var i = 0; i < array_length(global.TowerUnlocks); i++)
+	{
+		if global.TowerUnlocks[i][0] != obj_tower_cannon
+		{
+			global.TowerUnlocks[i][1] = false
+		}
+		else global.TowerUnlocks[i][1] = true
+	}
+	game_end()
+}
+
 if keyboard_check(vk_control) && keyboard_check_pressed(ord("H"))
 {
 	show_debug_overlay(!is_debug_overlay_open())
+	global.stars = 1000
 }
 //if keyboard_check_pressed(vk_shift)
 //{

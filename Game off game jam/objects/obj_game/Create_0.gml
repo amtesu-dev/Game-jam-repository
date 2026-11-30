@@ -1,3 +1,7 @@
+global.IniSetUp = false
+
+global.saveINI = noone 
+
 randomise()
 
 //camPosId = 0
