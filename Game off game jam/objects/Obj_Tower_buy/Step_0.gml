@@ -1,6 +1,6 @@
 //sprite_index = object_get_sprite(type)
-//x = mouse_x
-//y = mouse_y
+//x = obj_maus.x
+//y = obj_maus.y
 
 //if mouse_check_button_pressed(mb_left)
 //{

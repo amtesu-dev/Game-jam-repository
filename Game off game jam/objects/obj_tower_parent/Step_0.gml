@@ -71,7 +71,7 @@ if (can_shoot)
 			global.follow_mouse = not global.follow_mouse
 		}
 
-		if (global.follow_mouse) dest = point_direction(x,y,mouse_x,mouse_y)
+		if (global.follow_mouse) dest = point_direction(x,y,obj_maus.x,obj_maus.y)
 
 	#endregion
 

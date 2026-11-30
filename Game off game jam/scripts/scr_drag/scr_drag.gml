@@ -11,7 +11,7 @@ function scr_drag_update() {
 	// to start moving an item early bought.
 	if (dragged_id == noone) {
 		var _hits = ds_list_create();
-		var _hit_count = collision_point_list(mouse_x, mouse_y, all, false, true, _hits, true);
+		var _hit_count = collision_point_list(obj_maus.x, obj_maus.y, all, false, true, _hits, true);
 
 		for (var _i = 0; _i < _hit_count; _i++) {
 			var _candidate = _hits[| _i];
@@ -31,8 +31,8 @@ function scr_drag_update() {
 			if (!_mouse_pressed && !_shop_requested_drag) continue;
 
 			dragged_id = _candidate;
-			drag_offset_x = _candidate.x - mouse_x;
-			drag_offset_y = _candidate.y - mouse_y;
+			drag_offset_x = _candidate.x - obj_maus.x;
+			drag_offset_y = _candidate.y - obj_maus.y;
 			drag_start_depth = _candidate.depth;
 			_candidate.drag = true;
 			break;
@@ -50,8 +50,8 @@ function scr_drag_update() {
 		{
 			_grid_size = variable_global_exists("grid_size") ? global.grid_size : 64;
 
-			_target.x = mouse_x + drag_offset_x;
-			_target.y = mouse_y + drag_offset_y;
+			_target.x = obj_maus.x + drag_offset_x;
+			_target.y = obj_maus.y + drag_offset_y;
 			_target.depth = drag_start_depth - 1;
 			_target.drag = true;
 
@@ -63,8 +63,8 @@ function scr_drag_update() {
 				_target.bbox_right, _target.bbox_bottom,
 				_grid_objs, false, true
 			);
-			_mouse_hit = collision_point(mouse_x,mouse_y,_grid_objs,false,true);
-			_mouse_in_grid_obj = point_in_rectangle(mouse_x,mouse_y,_target.bbox_left, _target.bbox_top,_target.bbox_right, _target.bbox_bottom)
+			_mouse_hit = collision_point(obj_maus.x,obj_maus.y,_grid_objs,false,true);
+			_mouse_in_grid_obj = point_in_rectangle(obj_maus.x,obj_maus.y,_target.bbox_left, _target.bbox_top,_target.bbox_right, _target.bbox_bottom)
 			if (
 				_grid_snap
 				and _grid_hit != noone

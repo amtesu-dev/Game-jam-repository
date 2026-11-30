@@ -11,7 +11,7 @@ if (item != noone)
 	draw_sprite(_spr,-1,x,y - 10);
 	if (draw_tower)
 	{
-		draw_sprite(_spr,-1,mouse_x,mouse_y);
+		draw_sprite(_spr,-1,obj_maus.x,obj_maus.y);
 	}
 	
 	func_set_align(fa_center,fa_middle);

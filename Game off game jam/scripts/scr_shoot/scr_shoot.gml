@@ -23,7 +23,7 @@ function func_shoot_mouse(follow_mouse,input_shoot,spread_shoot,shoot_with_mouse
 
 	if follow_mouse //if the object should be looking at the mouse
 	{
-		tower.dest = point_direction(x,y,mouse_x,mouse_y)
+		tower.dest = point_direction(x,y,obj_maus.x,obj_maus.y)
 	}
 
 	if shoot_with_mouse // if the object should be shooting with the mouse

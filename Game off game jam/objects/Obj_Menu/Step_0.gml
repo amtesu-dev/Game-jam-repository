@@ -4,10 +4,6 @@ if page != "title"
 	{
 		instance_create_depth(x, y, depth - 1, Obj_Menu_sett)
 	}
-	if !instance_exists(Obj_menu_Btn_start)
-	{
-		instance_create_depth(x, y, depth - 1, Obj_menu_Btn_start)
-	}
 	if !instance_exists(Obj_Menu_Shop)
 	{
 		instance_create_depth(x, y, depth - 1, Obj_Menu_Shop)
@@ -46,27 +42,36 @@ if page = "main"
 	#region btn
 	
 	#endregion
+	if obj_maus.x >= GoMargin && obj_maus.x <= BASE_W - GoMargin
+	{
+		canSwapMain = true
+	}
 	if canSwapMain
 	{
 		if MenuTgXOff = 0
 		{
-			if mouse_x > BASE_W - GoMargin
+			if obj_maus.x > BASE_W - GoMargin
 			{
 				MenuTgXOff = -1920
 			}
-			else if mouse_x < GoMargin
+			else if obj_maus.x < GoMargin
 			{
 				MenuTgXOff = 1920
+			}
+			else if obj_maus.y > BASE_H - GoMargin
+			{
+				page = "LvSelect"
+				canSwapMain = false
 			}
 		}
 		else if MenuTgXOff = -1920
 		{
-			if mouse_x < GoMargin
+			if obj_maus.x < GoMargin
 			{
 				MenuTgXOff = 0
 				canSwapMain = false
 			}
-			if mouse_x > BASE_W - GoMargin && mouse_y > BASE_H - GoMargin
+			if obj_maus.x > BASE_W - GoMargin && obj_maus.y > BASE_H - GoMargin
 			{
 				if !instance_exists(Obj_Menu_ye)
 				{
@@ -76,19 +81,17 @@ if page = "main"
 		}
 		else if MenuTgXOff = 1920
 		{
-			if mouse_x > BASE_W - GoMargin
+			if obj_maus.x > BASE_W - GoMargin
 			{
 				MenuTgXOff = 0
 				canSwapMain = false
 			}
 		}
-	}
-	if mouse_x >= GoMargin && mouse_x <= BASE_W - GoMargin
-	{
-		canSwapMain = true
+		
 	}
 	
 	
+	 LvlLoad = 0
 }
 else
 {
@@ -100,29 +103,47 @@ if page = "LvSelect"
 	
 	if canSwapMain
 	{
-		if mouse_x > BASE_W - GoMargin && SelLvl + 1 < array_length(global.Levels)
+		if obj_maus.x > BASE_W - GoMargin && SelLvl + 1 < array_length(global.Levels)
 		{
 			SelLvl ++
 			canSwapMain = false
 		}
-		else if mouse_x < GoMargin && SelLvl > 0
+		else if obj_maus.x < GoMargin && SelLvl > 0
 		{
 			SelLvl--
 			canSwapMain = false
 		}
-		else if mouse_y < GoMargin
+		else if obj_maus.y < GoMargin
 		{
 			page = "main"
 			canSwapMain = false
 		}
+		else 
+		{
+			
+		}
+		
+		if obj_maus.y > BASE_H - 2*GoMargin
+		{
+			LvlLoad ++
+			if LvlLoad >= MaxLvlLoad
+			{
+				room_goto(global.Levels[SelLvl][0])
+			}
+		}
+		else LvlLoad = 0
 	}
 	LevelsTgXOff = SelLvl * -1920
-	if mouse_x >= GoMargin && mouse_y >= GoMargin && mouse_x <= BASE_W - GoMargin
+	if obj_maus.x >= GoMargin && obj_maus.y >= GoMargin && obj_maus.x <= BASE_W - GoMargin && obj_maus.y <= BASE_H - 2*GoMargin
 	{
 		canSwapMain = true
 	}
 }
 
+if !canSwapMain
+{
+	LvlLoad = 0
+}
 
 
 

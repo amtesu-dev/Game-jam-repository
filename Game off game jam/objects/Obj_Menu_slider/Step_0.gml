@@ -3,7 +3,7 @@ maxValX = Obj_Menu.MenuXOff + maxValXOff
 
 if drag = false
 {
-	if mouse_check_button(mb_left) && point_in_rectangle(mouse_x, mouse_y, x, y, x + sprite_width, y + sprite_height)
+	if mouse_check_button(mb_left) && point_in_rectangle(obj_maus.x, obj_maus.y, x, y, x + sprite_width, y + sprite_height)
 	{
 		drag = true
 	}
@@ -12,7 +12,7 @@ if drag = false
 }
 else
 {
-	x = clamp(mouse_x, minValX, maxValX)
+	x = clamp(obj_maus.x, minValX, maxValX)
 	if !mouse_check_button(mb_left)
 	{
 		drag = false

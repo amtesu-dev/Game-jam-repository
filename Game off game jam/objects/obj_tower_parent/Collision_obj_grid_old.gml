@@ -6,7 +6,7 @@
 //}
 
 
-//if (point_in_rectangle(mouse_x,mouse_y,other.bbox_left,other.bbox_top,other.bbox_right,other.bbox_bottom))
+//if (point_in_rectangle(obj_maus.x,obj_maus.y,other.bbox_left,other.bbox_top,other.bbox_right,other.bbox_bottom))
 //{
 //	//if (_my_grid != noone)
 //	//{

@@ -10,8 +10,8 @@
   "name":"Obj_menu_Btn_start",
   "overriddenProperties":[],
   "parent":{
-    "name":"menu",
-    "path":"folders/objects/menu.yy",
+    "name":"UNUSED",
+    "path":"folders/UNUSED.yy",
   },
   "parentObjectId":null,
   "persistent":false,

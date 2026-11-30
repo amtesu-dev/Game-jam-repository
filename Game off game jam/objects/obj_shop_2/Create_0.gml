@@ -34,7 +34,7 @@ mthd_set_vars = function()
 mthd_buy = function()
 {
 	
-	var _inst = instance_create_layer(mouse_x,mouse_y,creation_layer,item,{drag: true})
+	var _inst = instance_create_layer(obj_maus.x,obj_maus.y,creation_layer,item,{drag: true})
 	global.points -= item_price;
 	//with instance_create_layer(x, y, creation_layer, obj_tower_buy)
 	//{
@@ -61,7 +61,7 @@ mthd_set_vars();
 //_mouse_pressed = mouse_check_button_pressed(mb_left);
 //cond_mouse_hover = function()
 //{
-//	collision_point(mouse_x,mouse_y,self,false,false);
+//	collision_point(obj_maus.x,obj_maus.y,self,false,false);
 //}
 
 enum ST_SHOP

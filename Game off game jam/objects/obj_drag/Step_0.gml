@@ -3,8 +3,8 @@
 
 if (drag)
 {
-	x = mouse_x
-	y = mouse_y
+	x = obj_maus.x
+	y = obj_maus.y
 	//layer = layer_drag
 	
 	depth = depth_start - depth_change

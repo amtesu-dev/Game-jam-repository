@@ -41,7 +41,7 @@ global.fullscreen = false
 
 //[room, sprite, name]
 global.Levels = [
-[noone, spr_LevelThumbnail_Harbour, "Harbour"],
+[rm_1, spr_LevelThumbnail_Harbour, "Harbour"],
 [noone, spr_LevelThumbnail_Shore, "Shore"],
 [noone, spr_LevelThumbnail_Rocks, "Rocks"],
 ]
