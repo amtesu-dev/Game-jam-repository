@@ -1,4 +1,4 @@
-dist = 130
+dist = 110
 start = [0,0]//in step
 Starstart = [0,0]//same
 

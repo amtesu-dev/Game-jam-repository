@@ -55,4 +55,4 @@ zoom = {
 };
 
 
-room_goto(room_next(room));
+room_goto(rm_menu);

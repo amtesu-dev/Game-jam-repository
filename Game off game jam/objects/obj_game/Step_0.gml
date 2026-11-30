@@ -13,6 +13,8 @@ if keyboard_check(vk_control) && keyboard_check_pressed(ord("H"))
 //	Obj_Cam.TgY = CamPosArr[camPosId][1]
 //}
 
+
+
 for(var i = 0; i < array_length(global.TowerUnlocks); i++)
 {
 	if global.TowerUnlocks[i][1]

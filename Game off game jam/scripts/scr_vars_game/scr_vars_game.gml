@@ -26,11 +26,11 @@ global.array_ships = [];
 
 //[id, unlocked, sprite]
 global.TowerUnlocks = [
-[obj_tower_cannon, true, spr_cannon, 0],
-[obj_tower_2, false, spr_tower2, 100],
-[obj_tower_mortar, false, spr_cannon, 100],
-[obj_tower_harpoon, false, spr_cannon, 70],
-[obj_tower_buoy, false, spr_buoy_notDamaged, 70],
+[obj_tower_cannon, true, spr_cannon, 0, "Cannon"],
+[obj_tower_2, false, spr_tower2, 100, "Minigun"],
+[obj_tower_mortar, false, spr_cannon, 100, "Mortar"],
+[obj_tower_harpoon, false, spr_cannon, 70, "Harpoon"],
+[obj_tower_buoy, false, spr_buoy_notDamaged, 70, "Buoy"],
 ]
 
 global.stars = 400
@@ -43,7 +43,5 @@ global.fullscreen = false
 global.Levels = [
 [noone, spr_LevelThumbnail_Harbour, "Harbour"],
 [noone, spr_LevelThumbnail_Shore, "Shore"],
-[noone, spr_LevelThumbnail_Harbour, "Open Seas"],
-[noone, spr_LevelThumbnail_Harbour, "Rocky Shore"],
-[noone, spr_LevelThumbnail_Harbour, "Dark Castle"],
+[noone, spr_LevelThumbnail_Rocks, "Rocks"],
 ]
