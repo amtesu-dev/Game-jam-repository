@@ -13,7 +13,16 @@ if keyboard_check(vk_control) && keyboard_check_pressed(ord("H"))
 //	Obj_Cam.TgY = CamPosArr[camPosId][1]
 //}
 
-
+for(var i = 0; i < array_length(global.TowerUnlocks); i++)
+{
+	if global.TowerUnlocks[i][1]
+	{
+		if !array_contains(global.array_items, global.TowerUnlocks[i][0])
+		{
+			array_push(global.array_items, global.TowerUnlocks[i][0])
+		}
+	}
+}
 
 //update the dragging process
 //if (not update_drag)

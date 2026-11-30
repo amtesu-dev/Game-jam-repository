@@ -9,11 +9,11 @@ if point_in_rectangle(mouse_x, mouse_y, x, y, x + sprite_width, y + sprite_heigh
 	}
 }
 
-if !variable_global_get(variable)
+if variable_global_get(variable)
 {
-	sprite_index = Spr_checkbox_off
+	sprite_index = Spr_ChBox_On
 }
 else
 {
-	sprite_index = Spr_checkbox_on
+	sprite_index = Spr_ChBox_Off
 }

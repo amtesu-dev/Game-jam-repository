@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v2",
+  "$GMNotes":"v1",
   "%Name":"few additions and fixes for the scr_drag",
   "name":"few additions and fixes for the scr_drag",
   "parent":{

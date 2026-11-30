@@ -1,8 +1,7 @@
-XOff = 500
-YOff = 500
-
-IsGlobal = true
-
 variable = "fullscreen"
-
+IsGlobal = true
+	
+XOff = 2190
+YOff = 500
+	
 name = "Fullscreen"

@@ -11,7 +11,7 @@ if page != "title"
 	if !instance_exists(Obj_Menu_Shop)
 	{
 		instance_create_depth(x, y, depth - 1, Obj_Menu_Shop)
-}
+	}
 }
 
 if page = "title"

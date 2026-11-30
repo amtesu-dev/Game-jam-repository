@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v2",
+  "$GMNotes":"v1",
   "%Name":"we could probalby use less button objs",
   "name":"we could probalby use less button objs",
   "parent":{
