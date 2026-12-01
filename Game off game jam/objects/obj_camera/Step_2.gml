@@ -9,7 +9,7 @@ if (not instance_exists(camera_target) and not target_is_pos) exit;
 if (not target_is_pos)
 {
 	_target_x = camera_target.x - VIEW_W / 2;
-	_target_y = camera_target.y - VIEW_H / 2;
+	_target_y = camera_target.y - VIEW_H / 2 - 200;
 	// the x and y postion the camera would be set to to follow the object
 }
 else

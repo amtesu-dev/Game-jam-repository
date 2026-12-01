@@ -1,5 +1,5 @@
 
-//__obj_camera_view_methods();
+//__obj_camera_view_methods();z
 //__obj_camera_window_methods();
 
 //window_scale = mthd_calculate_max_window_scale();

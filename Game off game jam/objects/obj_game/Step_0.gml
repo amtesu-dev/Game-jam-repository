@@ -82,10 +82,10 @@ if keyboard_check_pressed(vk_shift)
 
 if order  < array_length(global.array_ships)
 	{
-if (global.array_ships[order] != undefined) 
-	{
-		obj_camera.camera_target = global.array_ships[order]
-		//camera_target.can_move = true;
-	}
+		if (global.array_ships[order] != undefined) 
+		{
+			obj_camera.camera_target = global.array_ships[order]
+			//camera_target.can_move = true;
+		}
 	}
 ex_code_step();

@@ -4,6 +4,11 @@ if image_angle > 90 && image_angle < 270
 }
 else image_yscale = 1
 
+if hp <= 0
+{
+	instance_destroy()
+}
+
 // Keep hull health inside its valid range and destroy when depleted.
 hp = clamp(hp, 0, hp_max);
 if (hp <= 0) {
@@ -22,7 +27,7 @@ if (hp <= 0) {
 //tower.y = _arr[1];
 //tower.image_angle = _arr[2];
 
-#region movement
+/*#region movement
 	
 	
 	// checks if the ship is the camera's target, if so then the ship can move
@@ -73,7 +78,7 @@ if (hp <= 0) {
 		if (image_follow_dir) image_angle = direction
 	}
 #endregion
-
+*/
 
 
 

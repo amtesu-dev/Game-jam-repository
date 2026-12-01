@@ -1,3 +1,4 @@
+/*
 if (draw_route) {
     var _next_node = noone;
     var _next_order = 1000000000;

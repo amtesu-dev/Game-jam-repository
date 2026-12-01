@@ -38,7 +38,7 @@ function func_shop_ui_set()
 			_c_item = instance_create_depth(x,y,func_get_layer_depth(LAYER.ui) - 10,obj_shop_2,
 			{
 				x_offset:  _gap + _gap_start + ((2 *_gap  + sprite_get_width(spr_UI_panel) / 2 - 10) * i),
-				y_offset: _spr_h + 10,
+				y_offset: BASE_H - (_spr_h + 10),
 				item: itm,
 				set_ui_pos: true,
 				_shop_slot: i + 1

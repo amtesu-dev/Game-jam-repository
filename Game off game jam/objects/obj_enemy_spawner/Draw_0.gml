@@ -1,3 +1,4 @@
+/*
 draw_self();
 if (waves_enabled) {
     var _status = "WAVE " + string(wave_number);

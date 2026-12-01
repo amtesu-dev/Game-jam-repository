@@ -19,6 +19,7 @@
   "height":1080,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"b558f9ad-3005-4a30-aa8d-bbea72109768","blendMode":0,"displayName":"Layer 2","isLocked":false,"name":"b558f9ad-3005-4a30-aa8d-bbea72109768","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"83f387b3-c512-40c2-909e-6998495cbfeb","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"83f387b3-c512-40c2-909e-6998495cbfeb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"3af462f7-f147-4d0f-adbc-55bc8609561b","blendMode":0,"displayName":"default","isLocked":false,"name":"3af462f7-f147-4d0f-adbc-55bc8609561b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
