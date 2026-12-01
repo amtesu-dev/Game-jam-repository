@@ -75,15 +75,17 @@ for(var i = 0; i < array_length(global.TowerUnlocks); i++)
 if keyboard_check_pressed(vk_shift)
 {
 	//if (camera_target != noone) camera_target.can_move = false;
-
-	order ++;
+	
+		order ++;
 	if (order == array_length(global.array_ships)) order = 0;
-	
-	
-	if (global.array_ships[order] != undefined) 
+}
+
+if order  < array_length(global.array_ships)
+	{
+if (global.array_ships[order] != undefined) 
 	{
 		obj_camera.camera_target = global.array_ships[order]
 		//camera_target.can_move = true;
 	}
-}
+	}
 ex_code_step();
