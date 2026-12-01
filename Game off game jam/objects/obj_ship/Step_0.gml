@@ -1,3 +1,9 @@
+if image_angle > 90 && image_angle < 270
+{
+	image_yscale = -1
+}
+else image_yscale = 1
+
 // Keep hull health inside its valid range and destroy when depleted.
 hp = clamp(hp, 0, hp_max);
 if (hp <= 0) {

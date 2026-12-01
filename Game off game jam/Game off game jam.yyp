@@ -290,6 +290,7 @@
     {"id":{"name":"spr_spawn_location","path":"sprites/spr_spawn_location/spr_spawn_location.yy",},},
     {"id":{"name":"spr_tower_col","path":"sprites/spr_tower_col/spr_tower_col.yy",},},
     {"id":{"name":"spr_tower2","path":"sprites/spr_tower2/spr_tower2.yy",},},
+    {"id":{"name":"Spr_UDEAD","path":"sprites/Spr_UDEAD/Spr_UDEAD.yy",},},
     {"id":{"name":"spr_ui_arrow","path":"sprites/spr_ui_arrow/spr_ui_arrow.yy",},},
     {"id":{"name":"spr_ui_bar","path":"sprites/spr_ui_bar/spr_ui_bar.yy",},},
     {"id":{"name":"spr_UI_buttons","path":"sprites/spr_UI_buttons/spr_UI_buttons.yy",},},

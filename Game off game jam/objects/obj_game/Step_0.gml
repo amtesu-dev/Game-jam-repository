@@ -27,7 +27,6 @@ if keyboard_check(vk_control) && keyboard_check_pressed(ord("R"))
 if keyboard_check(vk_control) && keyboard_check_pressed(ord("H"))
 {
 	show_debug_overlay(!is_debug_overlay_open())
-	global.stars = 1000
 }
 //if keyboard_check_pressed(vk_shift)
 //{
@@ -70,32 +69,6 @@ for(var i = 0; i < array_length(global.TowerUnlocks); i++)
 
 #region dev tools
 
-if keyboard_check_pressed(ord("R"))
-{
-	room_restart();
-}
-
-if keyboard_check_pressed(vk_escape)
-{
-	game_restart()
-}
-
-if keyboard_check_pressed(ord("N")) and room_next(room) != -1
-{
-	room_goto_next()
-}
-
-if keyboard_check_pressed(ord("P")) and room_previous(room) != -1
-{
-	room_goto_previous()
-}
-
-if keyboard_check_pressed(ord("M"))
-{
-	room_goto(rm_menu)
-}
-
-#endregion
 
 
 // controling the camera targets

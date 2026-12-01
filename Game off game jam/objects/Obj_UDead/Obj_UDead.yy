@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Spr_YE",
-    "path":"sprites/Spr_YE/Spr_YE.yy",
+    "name":"Spr_UDEAD",
+    "path":"sprites/Spr_UDEAD/Spr_UDEAD.yy",
   },
   "spriteMaskId":null,
   "visible":true,
