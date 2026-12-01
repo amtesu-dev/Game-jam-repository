@@ -6,7 +6,7 @@
   "name":"scr_states",
   "parent":{
     "name":"variables",
-    "path":"folders/objects/game/system/scripts/variables.yy",
+    "path":"folders/scripts/variables.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

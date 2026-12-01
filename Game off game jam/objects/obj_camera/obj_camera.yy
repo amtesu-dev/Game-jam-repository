@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"camera",
-    "path":"folders/objects/game/system/scripts/functions/camera.yy",
+    "path":"folders/scripts/functions/camera.yy",
   },
   "parentObjectId":null,
   "persistent":true,

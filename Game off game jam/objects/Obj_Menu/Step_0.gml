@@ -60,9 +60,15 @@ if page = "main"
 			}
 			else if obj_maus.y > BASE_H - GoMargin
 			{
-				page = "LvSelect"
-				canSwapMain = false
+				LvlLoad ++
+				if LvlLoad >= MaxLvlLoad
+				{
+					room_goto(global.Levels[SelLvl][0])
+				}
 			}
+			else LvlLoad = 0
+
+			
 		}
 		else if MenuTgXOff = -1920
 		{
@@ -91,53 +97,6 @@ if page = "main"
 	}
 	
 	
-	 LvlLoad = 0
-}
-else
-{
-}
-
-if page = "LvSelect"
-{
-	MenuTgYOff = -1080
-	
-	if canSwapMain
-	{
-		if obj_maus.x > BASE_W - GoMargin && SelLvl + 1 < array_length(global.Levels)
-		{
-			SelLvl ++
-			canSwapMain = false
-		}
-		else if obj_maus.x < GoMargin && SelLvl > 0
-		{
-			SelLvl--
-			canSwapMain = false
-		}
-		else if obj_maus.y < GoMargin
-		{
-			page = "main"
-			canSwapMain = false
-		}
-		else 
-		{
-			
-		}
-		
-		if obj_maus.y > BASE_H - 2*GoMargin
-		{
-			LvlLoad ++
-			if LvlLoad >= MaxLvlLoad
-			{
-				room_goto(global.Levels[SelLvl][0])
-			}
-		}
-		else LvlLoad = 0
-	}
-	LevelsTgXOff = SelLvl * -1920
-	if obj_maus.x >= GoMargin && obj_maus.y >= GoMargin && obj_maus.x <= BASE_W - GoMargin && obj_maus.y <= BASE_H - 2*GoMargin
-	{
-		canSwapMain = true
-	}
 }
 
 if !canSwapMain

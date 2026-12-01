@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"variables",
-    "path":"folders/objects/game/system/scripts/variables.yy",
+    "path":"folders/scripts/variables.yy",
   },
   "parentObjectId":null,
   "persistent":false,

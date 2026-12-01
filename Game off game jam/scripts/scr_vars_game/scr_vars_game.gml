@@ -34,14 +34,8 @@ global.TowerUnlocks = [
 ]
 
 global.stars = 400
+global.StarsGained = 0
 
 global.mastervolume = 1
 
 global.fullscreen = false
-
-//[room, sprite, name]
-global.Levels = [
-[rm_1, spr_LevelThumbnail_Harbour, "Harbour"],
-[noone, spr_LevelThumbnail_Shore, "Shore"],
-[noone, spr_LevelThumbnail_Rocks, "Rocks"],
-]
