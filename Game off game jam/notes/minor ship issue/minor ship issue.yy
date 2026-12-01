@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"minor ship issue",
   "name":"minor ship issue",
   "parent":{

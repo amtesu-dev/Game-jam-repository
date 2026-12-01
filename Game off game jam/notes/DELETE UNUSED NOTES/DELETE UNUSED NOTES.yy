@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"DELETE UNUSED NOTES",
   "name":"DELETE UNUSED NOTES",
   "parent":{

@@ -7,6 +7,7 @@ randomise()
 //camPosId = 0
 //CamPosArr = [[0, 0], [1376, 0]]
 
+ track = undefined
 
 
 x = 0

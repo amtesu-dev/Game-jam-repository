@@ -12,6 +12,15 @@ global.wave_manager = {
 	routes_configured: false
 };
 
+if room = rm_menu
+{
+	track = audio_play_sound(ostMenu, 1, true, 0.5, 0, 1)
+}
+
+else
+{
+}
+
 ex_code_room_start();
 
 if (room != rm_menu)

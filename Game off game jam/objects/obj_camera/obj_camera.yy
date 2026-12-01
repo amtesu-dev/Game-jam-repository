@@ -37,7 +37,7 @@
     {"$GMObjectProperty":"v2","%Name":"cam_perc","filters":[],"listItems":[],"multiselect":false,"name":"cam_perc","rangeEnabled":true,"rangeMax":1.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.2","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"_x","filters":[],"listItems":[],"multiselect":false,"name":"_x","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"_y","filters":[],"listItems":[],"multiselect":false,"name":"_y","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"target_is_pos","filters":[],"listItems":[],"multiselect":false,"name":"target_is_pos","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varDescription":"a variable for setting whether the target is a position and NOT an instance","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"target_is_pos","filters":[],"listItems":[],"multiselect":false,"name":"target_is_pos","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varDescription":"a variable for setting whether the target is a position and NOT an instance","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
