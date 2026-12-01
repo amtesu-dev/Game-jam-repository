@@ -63,7 +63,7 @@ if page = "main"
 				LvlLoad ++
 				if LvlLoad >= MaxLvlLoad
 				{
-					room_goto(global.Levels[SelLvl][0])
+					room_goto(rm_lvl_layout)
 				}
 			}
 			else LvlLoad = 0
